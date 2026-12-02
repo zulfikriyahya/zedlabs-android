@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Unduh ZEDLABS Android untuk Windows, Debian, dan distribusi berbasis Red Hat.">
+  <link rel="canonical" href="https://deb.zedlabs.id/zedlabs-android/">
+  <link rel="icon" href="ikon.png" type="image/png">
+  <link rel="stylesheet" href="gaya.css">
+  <script src="salin.js" defer></script>
+  <title>ZEDLABS Android | Unduhan dan pemasangan</title>
+</head>
+<body>
+  <header><nav aria-label="Navigasi utama"><a href="#aplikasi">ZEDLABS Android</a><a href="https://github.com/zulfikriyahya/zedlabs-android/releases/tag/v0.5.5">Rilis GitHub</a></nav></header>
+  <main id="aplikasi">
+    <section class="pengenal" aria-labelledby="judul">
+      <div>
+        <p class="rincian">Versi 0.5.5</p>
+        <h1 id="judul">ZEDLABS<br>Android</h1>
+        <p>Cadangkan berkas, pindahkan data, dan tampilkan layar ponsel Samsung dari komputer melalui USB.</p>
+        <a class="tombol" href="#pasang">Pilih paket</a>
+      </div>
+      <div class="lambang"><img src="ikon.png" alt="" width="256" height="256"></div>
+    </section>
+
+    <section id="pasang" aria-labelledby="judul-pasang">
+      <h2 id="judul-pasang">Unduh dan pasang</h2>
+      <div class="paket">
+        <article>
+          <h3>Debian</h3>
+          <p>Debian 13, Intel atau AMD 64-bit.</p>
+          <div class="aksi">
+            <a class="tombol" href="/pool/main/z/zedlabs-android/zedlabs-android_0.5.5_amd64.deb" download="zedlabs-android-amd64-0.5.5.deb">Unduh .deb</a>
+            <button class="salin" type="button" data-perintah="debian">Salin perintah</button>
+          </div>
+          <input class="perintah" id="debian" aria-label="Perintah pemasangan Debian" readonly value="sudo apt install ./zedlabs-android-amd64-0.5.5.deb">
+          <p class="catatan">Setelah mengunduh paket, jalankan perintah di Terminal dari folder unduhan.</p>
+        </article>
+
+        <article>
+          <h3>Red Hat dan Fedora</h3>
+          <p>Paket x86-64 untuk distribusi berbasis RPM dengan glibc 2.35 atau lebih baru.</p>
+          <div class="aksi">
+            <a class="tombol" href="https://github.com/zulfikriyahya/zedlabs-android/releases/download/v0.5.5/zedlabs-android-0.5.5-1.x86_64.rpm">Unduh .rpm</a>
+            <button class="salin" type="button" data-perintah="rpm">Salin perintah</button>
+          </div>
+          <input class="perintah" id="rpm" aria-label="Perintah pemasangan RPM" readonly value="sudo dnf install https://github.com/zulfikriyahya/zedlabs-android/releases/download/v0.5.5/zedlabs-android-0.5.5-1.x86_64.rpm">
+          <p class="catatan">Jalankan perintah di Terminal. Untuk paket lokal, gunakan <code>sudo dnf install ./zedlabs-android-0.5.5-1.x86_64.rpm</code>.</p>
+        </article>
+
+        <article class="windows">
+          <h3>Windows</h3>
+          <p>Pilih sesuai jenis sistem di <strong>Pengaturan > Sistem > Tentang</strong>. Jalankan berkas yang diunduh, lalu buka ZEDLABS Android dari menu Mulai.</p>
+          <div class="aksi">
+            <a class="tombol" href="https://github.com/zulfikriyahya/zedlabs-android/releases/download/v0.5.5/zedlabs-android-0.5.5-windows-amd64.exe">x64</a>
+            <a class="tombol sekunder" href="https://github.com/zulfikriyahya/zedlabs-android/releases/download/v0.5.5/zedlabs-android-0.5.5-windows-386.exe">x86 (32-bit)</a>
+            <a class="tombol sekunder" href="https://github.com/zulfikriyahya/zedlabs-android/releases/download/v0.5.5/zedlabs-android-0.5.5-windows-arm64.exe">ARM64</a>
+          </div>
+        </article>
+      </div>
+      <p id="status-salin" role="status" class="status"></p>
+      <p><a href="https://github.com/zulfikriyahya/zedlabs-android/releases/download/v0.5.5/SHA256SUMS">Lihat checksum SHA-256</a></p>
+    </section>
+
+    <section aria-labelledby="judul-mulai">
+      <h2 id="judul-mulai">Hubungkan ponsel Samsung</h2>
+      <ol>
+        <li>Aktifkan <strong>Debugging USB</strong> di Opsi pengembang ponsel.</li>
+        <li>Sambungkan kabel data USB. Buka kunci ponsel dan setujui permintaan izin debugging.</li>
+        <li>Buka <strong>ZEDLABS Android</strong>. Cadangan disimpan di folder <code>Cadangan Android</code> milik pengguna.</li>
+      </ol>
+      <details>
+        <summary>Pencadangan otomatis di Linux</summary>
+        <p>Jalankan perintah berikut dari sesi desktop sebagai pengguna biasa.</p>
+        <div class="aksi">
+          <button class="salin" type="button" data-perintah="pantau">Salin perintah</button>
+          <input class="perintah" id="pantau" aria-label="Perintah pencadangan otomatis" readonly value="systemctl --user daemon-reload &amp;&amp; systemctl --user enable --now zedlabs-android.service">
+        </div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

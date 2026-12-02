@@ -2,13 +2,21 @@
 
 ADB dan scrcpy sudah disertakan. Aplikasi terbuka di jendela desktop dan membawa ikon grafis sendiri.
 
-## Linux x86-64
+## Debian 13 amd64
+
+Ikuti [cara pemasangan ZEDLABS Android](https://deb.zedlabs.id/zedlabs-android/) untuk memasang lewat repositori APT atau mengunduh paket .deb.
+
+## Distribusi berbasis RPM x86-64
+
+Unduh paket RPM dari [halaman aplikasi](https://deb.zedlabs.id/zedlabs-android/) dan pasang dengan `sudo dnf install ./zedlabs-android-0.5.5-1.x86_64.rpm`. Paket memerlukan glibc 2.35 atau lebih baru.
+
+## Linux x86-64 dari arsip
 
 Ekstrak paket dan jalankan `./pasang.sh` sebagai pengguna biasa dari sesi desktop dengan systemd pengguna. Jika ditawari pemasangan aturan USB Samsung, setujui bila laptop belum memberi akses ADB. Tahap tersebut dapat meminta kata sandi administrator. Buka **ZEDLABS Android** dari menu aplikasi.
 
-## Windows x86-64
+## Windows x86, x64, dan ARM64
 
-Jalankan installer .exe. Buka **ZEDLABS Android** dari menu Mulai. Pemantau berjalan saat masuk ke akun Windows. Jika ADB tidak mendeteksi ponsel, pasang pengandar USB resmi Samsung. Pengandar perangkat dikelola Windows secara terpisah dari aplikasi.
+Pilih installer sesuai jenis sistem Windows, lalu jalankan berkas .exe. Buka **ZEDLABS Android** dari menu Mulai. Pemantau berjalan saat masuk ke akun Windows. Jika ADB tidak mendeteksi ponsel, pasang pengandar USB resmi Samsung. Pengandar perangkat dikelola Windows secara terpisah dari aplikasi.
 
 ## Penggunaan
 

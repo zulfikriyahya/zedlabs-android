@@ -8,10 +8,14 @@ ShowInstDetails show
 Page directory
 Page instfiles
 
+!ifndef BINER
+!define BINER "bin/zedlabs-android.exe"
+!endif
+
 Section
   SetShellVarContext current
   SetOutPath "$INSTDIR"
-  File "bin/zedlabs-android.exe"
+  File /oname=zedlabs-android.exe "${BINER}"
   File "buka.vbs"
   File "ikon/zedlabs-android.ico"
   File "PASANG.md"

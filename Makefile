@@ -16,3 +16,18 @@ build:
 	go build -buildvcs=false -tags novulkan -trimpath -ldflags="-X gioui.org/app.ID=id.zedlabs.Android" -o bin/zedlabs-android .
 uji:
 	go test -buildvcs=false -tags novulkan ./...
+
+VERSI_RILIS := 0.5.5
+
+.PHONY: halaman-apt publikasi-apt
+halaman-apt:
+	install -d dist/halaman-apt
+	install -m644 publikasi/index.html publikasi/gaya.css publikasi/salin.js dist/halaman-apt/
+	install -m644 ikon/zedlabs-android.png dist/halaman-apt/ikon.png
+	install -m644 font/lexend_regular.ttf dist/halaman-apt/lexend.ttf
+	install -m644 font/OFL-Lexend.txt dist/halaman-apt/
+	tar -czf dist/halaman-apt.tar.gz -C dist/halaman-apt .
+
+publikasi-apt: halaman-apt
+	cd dist/$(VERSI_RILIS) && sha256sum zedlabs-android-amd64-$(VERSI_RILIS).deb >SHA256SUMS.deb
+	tar -cf - -C dist/$(VERSI_RILIS) zedlabs-android-amd64-$(VERSI_RILIS).deb SHA256SUMS.deb -C .. halaman-apt.tar.gz | ssh -o BatchMode=yes server "$$(cat publikasi/deploy.sh)"

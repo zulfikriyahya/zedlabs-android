@@ -1,6 +1,13 @@
 # Riwayat perubahan
 
+## 0.5.5
+
+- Sediakan installer Windows x86, x64, dan ARM64 serta paket Debian dan RPM amd64.
+- Tata ulang halaman unduhan dan tambahkan tombol salin perintah pemasangan.
+
 ## 0.5.4
+
+- Publikasikan paket Debian amd64 dan halaman pemasangan melalui repositori APT ZEDLABS.
 
 - Tambahkan penghapusan langsung kandidat cache, thumbnail, dan sampah melalui tombol Hapus kandidat.
 
