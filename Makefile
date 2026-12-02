@@ -29,5 +29,5 @@ halaman-apt:
 	tar -czf dist/halaman-apt.tar.gz -C dist/halaman-apt .
 
 publikasi-apt: halaman-apt
-	cd dist/$(VERSI_RILIS) && sha256sum zedlabs-android-amd64-$(VERSI_RILIS).deb >SHA256SUMS.deb
-	tar -cf - -C dist/$(VERSI_RILIS) zedlabs-android-amd64-$(VERSI_RILIS).deb SHA256SUMS.deb -C .. halaman-apt.tar.gz | ssh -o BatchMode=yes server "$$(cat publikasi/deploy.sh)"
+	cd dist/$(VERSI_RILIS) && sha256sum zedlabs-android-amd64-$(VERSI_RILIS).deb >SHA256SUMS-APT.txt
+	tar -cf - -C dist/$(VERSI_RILIS) zedlabs-android-amd64-$(VERSI_RILIS).deb SHA256SUMS-APT.txt -C .. halaman-apt.tar.gz | ssh -o BatchMode=yes server "$$(cat publikasi/deploy.sh)"

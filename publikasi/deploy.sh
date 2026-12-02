@@ -6,7 +6,7 @@ tar -xf - -C "$arsip"
 paket=zedlabs-android-amd64-0.5.6.deb
 # Periksa paket sebelum dikirim ke kontainer.
 # checksum dibangun di mesin pengembangan.
-(cd "$arsip" && sha256sum --check --strict SHA256SUMS.deb)
+(cd "$arsip" && sha256sum --check --strict SHA256SUMS-APT.txt)
 pct config 211 | grep -qx 'hostname: repo-zedlabs'
 tujuan=$(pct exec 211 -- mktemp -d /var/lib/repo-zedlabs/masuk/android.XXXXXX)
 pct push 211 "$arsip/$paket" "$tujuan/$paket"
