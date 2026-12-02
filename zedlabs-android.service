@@ -1,0 +1,11 @@
+[Unit]
+Description=Pencadangan USB Samsung ZEDLABS
+
+[Service]
+ExecStart=%h/.local/bin/zedlabs-android pantau
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=default.target

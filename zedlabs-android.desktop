@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ZEDLABS Android
+Comment=Cadangan, perawatan, dan layar Samsung melalui USB
+Exec=sh -c "exec ~/.local/bin/zedlabs-android panel"
+Icon=zedlabs-android
+StartupWMClass=id.zedlabs.Android
+StartupNotify=true
+Categories=Utility;
+Terminal=false
