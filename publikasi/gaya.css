@@ -64,6 +64,7 @@ h3 { margin: 0; font-size: 1.45rem; }
   cursor: pointer;
 }
 .sekunder, .salin { background: var(--kertas); color: var(--tinta); }
+.salin { inline-size: 10rem; justify-content: center; }
 .tombol:hover, .salin:hover { box-shadow: 1px 1px 0 var(--tinta); text-decoration: underline; }
 .perintah {
   display: block;
