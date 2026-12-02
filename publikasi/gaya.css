@@ -31,7 +31,7 @@ section { margin-bottom: 3rem; }
 a { color: inherit; text-underline-offset: 0.2em; }
 :focus-visible { outline: 3px dashed var(--tinta); outline-offset: 4px; }
 .pengenal, article, details { border: 3px solid var(--tinta); background: var(--kertas); box-shadow: var(--bayang); }
-.pengenal { display: grid; grid-template-columns: 1.3fr 1fr; }
+.pengenal { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
 .pengenal > div:first-child, article, details { padding: clamp(1rem, 4vw, 2.25rem); }
 .pengenal p { max-width: 37ch; }
 .lambang {
