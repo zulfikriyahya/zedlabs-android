@@ -1,5 +1,5 @@
 [Unit]
-Description=Pencadangan USB Samsung ZEDLABS
+Description=Pencadangan USB Android ZEDLABS
 
 [Service]
 ExecStart=%h/.local/bin/zedlabs-android pantau

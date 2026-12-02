@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## 0.5.6
+
+- Pindahkan repositori dan halaman pemasangan ke repos.zedlabs.id.
+- Kenali perangkat USB dengan antarmuka ADB standar tanpa membatasi produsen.
+
 ## 0.5.5
 
 - Sediakan installer Windows x86, x64, dan ARM64 serta paket Debian dan RPM amd64.
@@ -40,7 +45,7 @@
 
 ## 0.2.0
 
-- Padamkan layar fisik Samsung saat mirroring dibuka.
+- Padamkan layar fisik Android saat mirroring dibuka.
 - Tambahkan installer Linux x86-64 untuk pemasangan per pengguna.
 
 ## 0.1.0 — 2026-12-02

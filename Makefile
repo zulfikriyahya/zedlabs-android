@@ -17,7 +17,7 @@ build:
 uji:
 	go test -buildvcs=false -tags novulkan ./...
 
-VERSI_RILIS := 0.5.5
+VERSI_RILIS := 0.5.6
 
 .PHONY: halaman-apt publikasi-apt
 halaman-apt:

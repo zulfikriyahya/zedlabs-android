@@ -13,7 +13,7 @@ tahap="$(mktemp -d)"
 trap 'rm -r -- "$tahap"' EXIT
 tar -xzf "$linux_rilis" -C "$tahap"
 unzip -q "$windows_rilis" -d "$tahap"
-nama=zedlabs-android-0.5.4-linux-x86_64
+nama=zedlabs-android-0.5.6-linux-x86_64
 mkdir -p "$tahap/$nama/scrcpy" "$tahap/$nama/ikon"
 install -m644 ikon/zedlabs-android.png "$tahap/$nama/ikon/"
 install -m755 bin/zedlabs-android pasang.sh "$tahap/$nama/"
@@ -25,6 +25,6 @@ done
 install -m644 ikon/zedlabs-android.png "$tahap/$nama/scrcpy/scrcpy.png"
 install -m644 ikon/zedlabs-android.png "$tahap/scrcpy-win64-v5.0.1/scrcpy.png"
 tar -czf "dist/$nama.tar.gz" -C "$tahap" "$nama"
-makensis -V2 "-DHASIL=dist/zedlabs-android-0.5.4-windows-x86_64.exe" "-DSCRCPY=$tahap/scrcpy-win64-v5.0.1" windows.nsi
+makensis -V2 "-DHASIL=dist/zedlabs-android-0.5.6-windows-x86_64.exe" "-DSCRCPY=$tahap/scrcpy-win64-v5.0.1" windows.nsi
 gzip -t "dist/$nama.tar.gz"
-file dist/zedlabs-android-0.5.4-windows-x86_64.exe
+file dist/zedlabs-android-0.5.6-windows-x86_64.exe

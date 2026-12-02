@@ -1,6 +1,6 @@
 # ZEDLABS Android
 
-Aplikasi lokal Linux berbasis Go untuk pencadangan satu arah dan pengelolaan Samsung melalui USB. Panel desktop Go menggunakan Gio pada Linux dan Windows. Mirroring dan kendali menggunakan scrcpy. Pemantau berjalan sebagai layanan systemd pengguna.
+Aplikasi lokal Linux berbasis Go untuk pencadangan satu arah dan pengelolaan Android melalui USB. Panel desktop Go menggunakan Gio pada Linux dan Windows. Mirroring dan kendali menggunakan scrcpy. Pemantau berjalan sebagai layanan systemd pengguna.
 Tampilan memakai Lexend yang disematkan di biner. Ikon aplikasi dan tindakan dihasilkan dengan `python3 ikon/buat.py`.
 
 Gunakan `make build`, `make cek`, `make uji`, dan `make pasang`. Berkas tersimpan di `~/Cadangan Android/<seri>/berkas`, dengan versi yang tergantikan di `versi`. Perintah `rapikan` mengelompokkan berdasarkan ekstensi dan bulan modifikasi.

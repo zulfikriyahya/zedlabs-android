@@ -7,7 +7,7 @@ URL: https://github.com/zulfikriyahya/zedlabs-android
 BuildArch: x86_64
 
 %description
-Panel desktop untuk pencadangan, transfer berkas, dan mirroring Samsung.
+Panel desktop untuk pencadangan, transfer berkas, dan mirroring Android.
 Paket menyertakan ADB, scrcpy, dan unit systemd pengguna.
 
 %install

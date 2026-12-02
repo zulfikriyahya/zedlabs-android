@@ -3,7 +3,7 @@ set -euo pipefail
 
 arsip=$(mktemp -d /tmp/publikasi-android.XXXXXX)
 tar -xf - -C "$arsip"
-paket=zedlabs-android-amd64-0.5.5.deb
+paket=zedlabs-android-amd64-0.5.6.deb
 # Periksa paket sebelum dikirim ke kontainer.
 # checksum dibangun di mesin pengembangan.
 (cd "$arsip" && sha256sum --check --strict SHA256SUMS.deb)
@@ -21,7 +21,7 @@ paket=$2
 akar=/srv/repo-zedlabs
 export GNUPGHOME=/var/lib/repo-zedlabs/kunci
 reprepro --basedir /var/lib/repo-zedlabs --confdir /etc/repo-zedlabs --outdir "$akar" --keepunreferencedfiles includedeb stable "$asal/$paket"
-berkas="$akar/pool/main/z/zedlabs-android/zedlabs-android_0.5.5_amd64.deb"
+berkas="$akar/pool/main/z/zedlabs-android/zedlabs-android_0.5.6_amd64.deb"
 cmp "$asal/$paket" "$berkas"
 gpg --batch --verify "$akar/dists/stable/InRelease"
 
@@ -33,9 +33,7 @@ ln -s "$rilis" "$rilis.tautan"
 mv -Tf "$rilis.tautan" "$akar/zedlabs-android"
 
 konfigurasi=/etc/nginx/sites-available/default
-if ! grep -Fq 'include /etc/nginx/zedlabs-android.conf;' "$konfigurasi"; then
-  cp -a "$konfigurasi" "$asal/nginx-sebelum"
-fi
+cp -a "$konfigurasi" "$asal/nginx-sebelum"
 cat >"$asal/zedlabs-android.conf" <<'NGINX'
 location = /zedlabs-android { return 308 /zedlabs-android/; }
 location = /zedlabs-android/ {
@@ -53,9 +51,10 @@ if [ -e /etc/nginx/zedlabs-android.conf ]; then
   cp -a /etc/nginx/zedlabs-android.conf "$asal/include-sebelum"
 fi
 install -m644 "$asal/zedlabs-android.conf" /etc/nginx/zedlabs-android.conf
-if [ -f "$asal/nginx-sebelum" ]; then
+if ! grep -Fq 'include /etc/nginx/zedlabs-android.conf;' "$konfigurasi"; then
   sed -i '/root \/srv\/repo-zedlabs;/a\    include /etc/nginx/zedlabs-android.conf;' "$konfigurasi"
 fi
+sed -i -E 's/^[[:space:]]*server_name .*;$/    server_name repos.zedlabs.id;/' "$konfigurasi"
 if ! nginx -t; then
   if [ -f "$asal/nginx-sebelum" ]; then cp -a "$asal/nginx-sebelum" "$konfigurasi"; fi
   if [ -f "$asal/include-sebelum" ]; then cp -a "$asal/include-sebelum" /etc/nginx/zedlabs-android.conf; fi

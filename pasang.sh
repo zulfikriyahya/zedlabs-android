@@ -66,7 +66,7 @@ systemctl --user daemon-reload
 systemctl --user enable --now zedlabs-android.service
 systemctl --user try-restart zedlabs-android.service
 if [ ! -r /usr/lib/udev/rules.d/51-android.rules ] && [ ! -r /etc/udev/rules.d/51-android.rules ] && [ ! -r /etc/udev/rules.d/70-zedlabs-android.rules ]; then
-    printf '%s' 'Pasang aturan izin USB Samsung melalui sudo? [y/T] '
+    printf '%s' 'Pasang aturan izin USB Android melalui sudo? [y/T] '
     read -r jawaban || jawaban=
     case "$jawaban" in
         y|Y) sudo install -m644 70-zedlabs-android.rules /etc/udev/rules.d/70-zedlabs-android.rules
