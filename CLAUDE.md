@@ -20,11 +20,11 @@ Mengikuti konfigurasi induk ekosistem ZEDLABS di `/home/zulfikriyahya/Dev/APP/CL
 
 ### Issue tracker
 
-Markdown lokal di `.scratch/` repo ini; pekerjaan lintas layanan di `.scratch/` induk; Linear tim `YAH` hanya dibaca. Lihat `docs/agents/issue-tracker.md`.
+Kombinasi Markdown lokal (`.scratch/` repo ini untuk spesifikasi dan ringkasan tiket bertautan `#<nomor>`) dan GitHub Issues repo ini; pekerjaan lintas layanan dicatat di `.scratch/` induk dan dibuatkan GitHub Issue di tiap repo terdampak. Lihat `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Lima label bawaan ditambah baris `Agen:` untuk penugasan. Lihat `docs/agents/triage-labels.md`.
+Lima label triage (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) dan label penugasan agen (`agen:claude`, `agen:codex`, `agen:agy`, `agen:continue`) pada GitHub Issues, diselaraskan dengan baris `Status:` dan `Agen:` di `.scratch/`. Lihat `docs/agents/triage-labels.md`.
 
 ### Domain docs
 

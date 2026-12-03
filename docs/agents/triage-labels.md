@@ -2,4 +2,4 @@
 
 Penunjuk ke konfigurasi induk ekosistem: `/home/zulfikriyahya/Dev/APP/docs/agents/triage-labels.md`.
 
-Label baris `Status:`: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. Tiket `ready-for-agent` diberi baris `Agen:` (`claude`, `codex`, `agy`, atau `continue`) sesuai aturan penugasan di berkas induk.
+Label GitHub Issues dan baris `Status:` di `.scratch/`: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. Tiket `ready-for-agent` diberi label `agen:claude`, `agen:codex`, `agen:agy`, atau `agen:continue` pada GitHub Issue serta baris `Agen:` yang sesuai di `.scratch/` menurut aturan penugasan di berkas induk.
