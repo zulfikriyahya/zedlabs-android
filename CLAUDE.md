@@ -13,3 +13,19 @@ Skrip di `rilis/` menyiapkan installer Windows dari arsip scrcpy yang diperiksa
 SHA-256 dan paket RPM dari berkas Debian dengan muatan aplikasi yang sama.
 Paket Linux rilis 0.5.5 memakai muatan biner dari paket Debian 0.5.4 karena
 perubahannya ada pada distribusi dan panduan pemasangan.
+
+## Agent skills
+
+Mengikuti konfigurasi induk ekosistem ZEDLABS di `/home/zulfikriyahya/Dev/APP/CLAUDE.md` (bagian Agent skills).
+
+### Issue tracker
+
+Markdown lokal di `.scratch/` repo ini; pekerjaan lintas layanan di `.scratch/` induk; Linear tim `YAH` hanya dibaca. Lihat `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Lima label bawaan ditambah baris `Agen:` untuk penugasan. Lihat `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` induk dan repo, `docs/adr/` repo, konsep dan keputusan inti. Lihat `docs/agents/domain.md`.
